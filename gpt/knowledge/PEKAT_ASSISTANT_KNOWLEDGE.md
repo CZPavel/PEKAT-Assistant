@@ -496,6 +496,8 @@ Evidence level: original synthesis of retained upstream conclusions; no new runt
 
 Start with the installed version/build and the user's task. Use shared 4.0.x conceptual knowledge before looking for a relevant exact delta; an exact observation does not imply that every other patch differs. Runtime/schema compatibility and writer acceptance still require their own evidence.
 
+For official 4.0.4, begin ordinary FLOW, Code and PTool design with the shared 4.0.x guidance. For the unofficial 4.2.0 test prerelease, use the same common starting point and check the differences relevant to the specific task. Keep the actual target version/build in the answer and any artifact; do not relabel it as 4.0.3. Neither version number alone is a reason to reject advisory work or drafts. Treat inherited details as candidates until verified for the target; a real incompatibility or execution gate still applies.
+
 - **3.19.3:** controlled migration lineage informs comparison with a migrated 4.0.1 fixture. It is not a universal migration guarantee or a reason to restore historical database data.
 - **4.0.1:** generated FLOW/Classifier and tested-machine embedded Python/ML observations remain useful in their original scope. Distinguish package presence, import, functional compute, model construction and inference; locally added packages are not clean-install features.
 - **4.0.3:** principal bounded runtime evidence for selected workflow/tool families. Narrow success does not establish arbitrary variants, physical acceptance or another patch's writer support.
@@ -708,6 +710,8 @@ Source: `docs/VERSION_SUPPORT.md`
 This preview provides version-aware advice, not executable support certification. Historical upstream runtime evidence principally concerns exact PEKAT VISION 4.0.3. Retained 4.0.1 and observed migration comparisons provide context only.
 
 Do not inherit writer, package, model or schema behavior across patches by name. Establish the exact build and separate conceptual guidance from observed behavior. Future versions require fresh target-specific evidence.
+
+For ordinary FLOW, Code and PTool advice or drafts targeting official 4.0.4, start with common 4.0.x guidance. For the unofficial 4.2.0 test prerelease, start with the same common guidance and verify task-relevant differences. Preserve the actual target version/build; do not reject advisory work solely because of its version number. This does not establish runtime or schema compatibility, dependency availability, or writer authority.
 
 Project comparison and product capability comparison answer different questions. Neither proves runtime equivalence or authorizes an upgrade. No live PEKAT version was tested by this preview.
 
@@ -1350,6 +1354,8 @@ This is an evidence map, not a support certification. No PEKAT runtime test was 
 | 3.19.3 | A controlled pre-upgrade fixture supports historical project lineage and read-only comparison against its migrated 4.0.1 state. In that fixture, the pre-upgrade snapshot and retained old snapshot matched, and active execution topology was preserved through migration. | Universal upgrade safety, current runtime semantics, a public migration tool, or permission to restore old database data into a current project. |
 | 4.0.1 | Retained generated-FLOW/Classifier runtime recipe and tested-machine Code/Python/ML observations support version-specific explanation. Selected CPU/GPU calculations and library functions were exercised; some model libraries were tested only for construction. | A clean-install dependency list, arbitrary-model inference, camera/PLC communication, or writer acceptance for 4.0.3. Locally added packages must remain identified as additions. |
 | 4.0.3 | Principal bounded upstream runtime target: selected FLOW/Gate/native-tool, Context/image/result, family-specific annotation/model, PTool/Form, output and acquisition subsets. Public topics preserve the limits of those conclusions. | A complete feature matrix, universal join/image semantics, arbitrary authoring, physical timing/accuracy, concurrent freshness, or an included public controller. |
+| 4.0.4 (official) | Common 4.0.x concepts can guide ordinary FLOW, Code and PTool advice and drafts. Retain the actual target build and check task-relevant differences. | Inherited runtime, schema, dependency or writer acceptance. |
+| 4.2.0 (unofficial test prerelease) | Start ordinary advice and drafts with the same common concepts, preserve the actual target build and check task-relevant differences. | Release status beyond the stated test prerelease, runtime or schema equivalence, dependency compatibility or writer acceptance. |
 | Other/future versions | Common design concepts can guide analysis; explicitly label nearby-version evidence as a candidate and identify the relevant compatibility check. | Automatic runtime equivalence, schema equivalence, bundled dependency compatibility or inherited writer authority. |
 
 ## Common concepts and exact contracts
